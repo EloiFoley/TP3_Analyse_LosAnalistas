@@ -1,5 +1,68 @@
 {
   "description": "Jeu limites (valeurs aux frontières) — à compléter par Aleck Santiago Pinilla Pulido (Mission 4).",
+  "joueur": {
+    "id": "J-DEMO",
+    "nom": "Joueur de démonstration",
+    "region": "Longueuil"
+  },
+  "regions": [
+    "Longueuil"
+  ],
+  "packages": [
+    {
+      "casTest": "US-09 — Facundo — Limite N5 : probabilité 0 %, supplément 0 $ (valeur moyenne = prix payé), tirage toujours produit de base",
+      "id": "test-zero",
+      "nom": "Package test 0 %",
+      "categorie": "Test",
+      "regions": [
+        "Longueuil"
+      ],
+      "publie": true,
+      "produitBase": {
+        "nom": "Produit de base test-zero",
+        "prixRegulier": 6.0
+      },
+      "produitPremium": {
+        "nom": "Produit premium test-zero",
+        "prixRegulier": 12.0
+      },
+      "niveaux": {
+        "standard": {
+          "supplement": 0.0,
+          "probabilitePremium": 0.0
+        },
+        "booste": {
+          "supplement": 0.0,
+          "probabilitePremium": 0.0
+        }
+      }
+    },
+    {
+      "casTest": "US-09 — Facundo — Limite N5 : probabilité 100 %, tirage toujours produit premium",
+      "id": "test-cent",
+      "nom": "Package test 100 %",
+      "categorie": "Test",
+      "regions": [
+        "Longueuil"
+      ],
+      "publie": true,
+      "produitBase": {
+        "nom": "Produit de base test-cent",
+        "prixRegulier": 6.0
+      },
+      "produitPremium": {
+        "nom": "Produit premium test-cent",
+        "prixRegulier": 12.0
+      },
+      "niveaux": {
+        "standard": {
+          "supplement": 2.0,
+          "probabilitePremium": 1.0
+        },
+        "booste": {
+          "supplement": 2.0,
+          "probabilitePremium": 1.0
+        }
   "joueur": { "id": "J-DEMO", "nom": "Joueur de démonstration", "region": "Longueuil" },
   "regions": ["Longueuil"],
   "packages": [
