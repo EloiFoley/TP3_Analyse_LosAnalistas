@@ -16,9 +16,10 @@ import {
 } from '../services/calculs.js'
 import { effectuerTirage } from '../services/tirageService.js'
 import { payerSimule } from '../services/paiementSimule.js'
+import { ajouterTirage } from '../services/historiqueService.js'
 
 function TirageContenu({ packageId, niveau }) {
-  const { donnees, ajouterTirage } = useDonnees()
+  const { donnees, jeu } = useDonnees()
   const [etat, setEtat] = useState('attente') // attente | paiement | termine | refuse
   const [resultat, setResultat] = useState(null)
   const [raisonRefus, setRaisonRefus] = useState('')
@@ -84,7 +85,7 @@ function TirageContenu({ packageId, niveau }) {
     setResultat({ ...tirage, prix })
     setEtat('termine')
     if (typeof ajouterTirage === 'function') {
-      ajouterTirage({
+      ajouterTirage(jeu, {
         date: new Date().toISOString(),
         packageId: pkg.id,
         packageNom: pkg.nom,
