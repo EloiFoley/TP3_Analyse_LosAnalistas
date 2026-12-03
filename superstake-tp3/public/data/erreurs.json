@@ -74,5 +74,12 @@
       }
     }
   ],
-  "historique": []
+  "historique": [
+    {"casTest": "US-13 — Anthony — Erreur : tirage valide de référence (doit s'afficher en premier)", "id": "T-E001", "date": "2026-11-20T14:00:00", "packageId": "us05-non-publie", "packageNom": "Package non publié", "niveau": "standard", "prixPaye": 8.74, "produitObtenu": "Café moulu 340 g", "premium": false, "statut": "Retire"},
+    {"casTest": "US-13 — Anthony — Erreur : date invalide (texte qui n'est pas une date)", "id": "T-E002", "date": "pas-une-date", "packageId": "us05-non-conforme", "packageNom": "Package non conforme", "niveau": "standard", "prixPaye": 8.0, "produitObtenu": "Cheddar doux 400 g", "premium": false, "statut": "Retire"},
+    {"casTest": "US-13 — Anthony — Erreur : statut inconnu (Gagne n'existe pas dans StatutTirage)", "id": "T-E003", "date": "2026-11-18T10:30:00", "packageId": "us05-non-conforme", "packageNom": "Package non conforme", "niveau": "booste", "prixPaye": 8.0, "produitObtenu": "Fromage fin d'une fromagerie locale 250 g", "premium": true, "statut": "Gagne"},
+    {"casTest": "US-13 — Anthony — Erreur : champs manquants (prixPaye, produitObtenu, premium, statut)", "id": "T-E004", "date": "2026-11-16T09:15:00", "packageId": "us05-proba-negative", "packageNom": "Package probabilité négative", "niveau": "standard"},
+    {"casTest": "US-13 — Anthony — Erreur : niveau inconnu (vip) et prix négatif", "id": "T-E005", "date": "2026-11-14T16:45:00", "packageId": "us05-proba-sup-1", "packageNom": "Package probabilité supérieure à 1", "niveau": "vip", "prixPaye": -5.0, "produitObtenu": "Poitrines de poulet 1 kg", "premium": false, "statut": "Paye"},
+    {"casTest": "US-13 — Anthony — Erreur : date absente", "id": "T-E006", "packageId": "us05-premium-sans-prix", "packageNom": "Package premium sans prix", "niveau": "booste", "prixPaye": 4.49, "produitObtenu": "Pain blanc tranché 675 g", "premium": false, "statut": "Expire"}
+  ]
 }

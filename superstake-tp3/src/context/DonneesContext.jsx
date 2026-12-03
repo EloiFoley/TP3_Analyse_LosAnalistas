@@ -3,7 +3,7 @@
 //   donnees.joueur, donnees.regions, donnees.packages, donnees.historique
 import { createContext, useContext, useEffect, useState } from 'react'
 
-export const JEUX_DISPONIBLES = ['normal', 'limites', 'erreurs']
+export const JEUX_DISPONIBLES = ['normal', 'limites', 'erreurs', 'vide']
 const CLE_JEU_ACTIF = 'superstake-jeu-actif'
 
 const DonneesContext = createContext(null)
