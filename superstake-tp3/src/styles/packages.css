@@ -1,0 +1,18 @@
+/* US-04 — Packages de ma région (Aleck) */
+.liste-packages {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.liste-packages .carte {
+  margin-bottom: 0;
+  overflow-wrap: anywhere; /* noms très longs : passage à la ligne, pas de défilement horizontal */
+}
+
+.liste-packages h2 {
+  font-size: 1.15rem;
+  margin-top: 0;
+}
