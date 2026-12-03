@@ -1,7 +1,7 @@
 {
   "description": "Jeu limites : valeurs aux frontières. Chaque membre ajoute ses cas pour son US (champ casTest).",
   "joueur": { "id": "J-DEMO", "nom": "Joueur de démonstration", "region": "Longueuil" },
-  "regions": ["Longueuil"],
+  "regions": ["Longueuil", "Varennes", "Sainte-Julie"],
   "packages": [
     {
       "casTest": "US-05 — Eloi — Limite : probabilité 0 % (standard), valeur moyenne = prix payé avec supplément 0 $",
@@ -99,6 +99,34 @@
       "niveaux": {
         "standard": { "supplement": 2.0, "probabilitePremium": 1.0 },
         "booste": { "supplement": 2.0, "probabilitePremium": 1.0 }
+      }
+    },
+    {
+      "casTest": "US-04 — Aleck — Limite : un seul package offert dans la région Varennes",
+      "id": "us04-une-seule-region",
+      "nom": "Package une seule région",
+      "categorie": "Fromage",
+      "regions": ["Varennes"],
+      "publie": true,
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
+      }
+    },
+    {
+      "casTest": "US-04 — Aleck — Limite : région Longueuil avec beaucoup de packages (8 offerts)",
+      "id": "us04-beaucoup",
+      "nom": "Package région chargée",
+      "categorie": "Fromage",
+      "regions": ["Longueuil"],
+      "publie": true,
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
       }
     }
   ],

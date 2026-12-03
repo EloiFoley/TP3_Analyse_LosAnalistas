@@ -72,6 +72,74 @@
         "standard": { "supplement": 0.50, "probabilitePremium": 0.15 },
         "booste": { "supplement": 1.00, "probabilitePremium": 0.30 }
       }
+    },
+    {
+      "casTest": "US-04 — Aleck — Erreur : seul package valide parmi des packages invalides, il doit être le seul affiché",
+      "id": "us04-temoin-valide",
+      "nom": "Package témoin valide",
+      "categorie": "Fromage",
+      "regions": ["Longueuil"],
+      "publie": true,
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
+      }
+    },
+    {
+      "casTest": "US-04 — Aleck — Erreur : champ regions manquant",
+      "id": "us04-sans-regions",
+      "nom": "Package sans régions",
+      "categorie": "Fromage",
+      "publie": true,
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
+      }
+    },
+    {
+      "casTest": "US-04 — Aleck — Erreur : regions est un texte au lieu d'une liste",
+      "id": "us04-regions-texte",
+      "nom": "Package regions en texte",
+      "categorie": "Fromage",
+      "regions": "Longueuil",
+      "publie": true,
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
+      }
+    },
+    {
+      "casTest": "US-04 — Aleck — Erreur : package offert seulement à Laval, région absente de la liste regions",
+      "id": "us04-region-inconnue",
+      "nom": "Package région inconnue",
+      "categorie": "Fromage",
+      "regions": ["Laval"],
+      "publie": true,
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
+      }
+    },
+    {
+      "casTest": "US-04 — Aleck — Erreur : champ publie manquant (doit être traité comme non publié)",
+      "id": "us04-publie-absent",
+      "nom": "Package sans champ publie",
+      "categorie": "Fromage",
+      "regions": ["Longueuil"],
+      "produitBase": { "nom": "Cheddar doux 400 g", "prixRegulier": 6.00 },
+      "produitPremium": { "nom": "Fromage fin d'une fromagerie locale 250 g", "prixRegulier": 12.00 },
+      "niveaux": {
+        "standard": { "supplement": 1.00, "probabilitePremium": 0.20 },
+        "booste": { "supplement": 2.00, "probabilitePremium": 0.40 }
+      }
     }
   ],
   "historique": [
